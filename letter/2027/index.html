@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<title>A New Year letter from the developer ❤️ · Tachimanga</title>
+<script>
+const preferred = (function resolveLanguage(languages, supported) {
+  for (const language of languages) {
+    const id = language.toLowerCase().replaceAll('_','-')
+    if (/^zh-(hant|tw|mo|hk)(-|$)/.test(id)) return 'zh-Hant'
+    if (/^pt-pt(-|$)/.test(id)) return 'pt-PT'
+    const base = id.split('-')[0]
+    if (supported.includes(base)) return base
+  }
+  return 'en'
+})(navigator.languages || [navigator.language], ["ar","be","de","en","es","fr","he","hu","id","it","lt","ml","mn","ms","nl","pt","pt-PT","ru","sv","ta","th","tr","uk","vi","zh","zh-Hant"]);
+if (preferred !== 'en') {
+  window.redirecting = true;
+  location.replace(preferred + '.html' + location.search + location.hash);
+}
+</script>
+<link rel="icon" href="/icons/logo.png">
+<style>:root {
+  color-scheme: light dark;
+  --paper: #fffdf8;
+  --ink: #242936;
+  --quiet: #676b75;
+  --line: #dfdfd9;
+  --blue: #135ca9;
+  --wash: #e4f1ff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #10141c;
+    --ink: #eceff5;
+    --quiet: #a5b0c1;
+    --line: #303744;
+    --blue: #8ac7ff;
+    --wash: #192e47;
+  }
+}
+* { box-sizing: border-box }
+body {
+  margin: auto;
+  max-width: 46rem;
+  padding: env(safe-area-inset-top) max(1.3rem,env(safe-area-inset-right)) max(4rem,env(safe-area-inset-bottom)) max(1.3rem,env(safe-area-inset-left));
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.125rem/1.65 system-ui,-apple-system,sans-serif;
+  -webkit-text-size-adjust: 100%;
+  overflow-wrap: anywhere;
+}
+header, bdi, label, .stamp { display:flex; align-items:center }
+header {
+  min-height: 4.3rem;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .2rem;
+  border-bottom: 1px solid var(--line);
+}
+bdi { font-size: 1rem; font-weight: 700; gap: .5rem; letter-spacing: -.02em }
+bdi img { border-radius: 24% }
+label { color: var(--blue); gap: .15rem }
+select { max-width: 7.5rem; padding: 0; height: 44px; font: 500 .9rem system-ui; background: var(--paper); border: none; color: inherit }
+.stamp { margin: clamp(2rem,6vw,4rem) 0 1rem; gap: 1rem; color: var(--blue); font-size: .87rem; font-weight: 700; letter-spacing: .14em }
+h1,h2 { text-wrap: balance; letter-spacing: -.035em; line-height: 1.16 }
+h1 { font: bold clamp(2.2rem,6.4vw,3.6rem)/1.12 Georgia,serif; margin: 0 }
+h2 { margin: 2.3em 0 .8em; font-size: clamp(1.55rem,4vw,2rem) }
+:lang(ar), :lang(ml), :lang(ta), :lang(th) { letter-spacing: normal; line-height: 1.78 }
+.subtitle, small { color:var(--quiet) }
+.subtitle { margin: .9rem 0 2.3rem; line-height: 1.45 }
+p { margin: 1.1em 0 }
+article > p:nth-of-type(5),footer p:first-child { font-weight: 650 }
+.poster img { width:100%; height:auto; display:block; border-radius: 1rem; margin: 1.6rem auto 2rem }
+.poster { cursor:zoom-in }
+ul { padding-inline-start: 1.3rem }
+li { margin: .65rem 0; padding-inline-start:.3rem }
+li::marker { color:var(--blue) }
+.support { margin: 2.1rem 0; text-align:center }
+.support a { display:inline-block; color: var(--blue); background: var(--wash); text-decoration:none; font-weight: 640; padding:.8rem 1.1rem; border-radius: .95rem; font-size: 1rem }
+.support a:active { opacity:.7 }
+small { display:block; margin-top:.7rem; line-height:1.5; font-size:.88rem }
+footer { padding-top:1rem; border-top:1px solid var(--line) }
+.signature { color:var(--blue); font: italic 1.24rem/1.5 Georgia,serif }
+@media(max-width:365px) {
+  body { padding-inline: max(1rem,env(safe-area-inset-left),env(safe-area-inset-right)); font-size:1.05rem }
+  select { max-width: 6rem }
+  label svg { display:none }
+}
+</style>
+</head>
+<body>
+<header>
+  <bdi><img width="32" height="32" alt="" src="/icons/logo.png"> Tachimanga</bdi>
+  <label><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><select aria-label="Language · English"><option lang="ar" value="ar">العربية</option><option lang="be" value="be">Беларуская</option><option lang="de" value="de">Deutsch</option><option lang="en" value="en" selected>English</option><option lang="es" value="es">Español</option><option lang="fr" value="fr">Français</option><option lang="he" value="he">עברית</option><option lang="hu" value="hu">Magyar</option><option lang="id" value="id">Bahasa Indonesia</option><option lang="it" value="it">Italiano</option><option lang="lt" value="lt">Lietuvių</option><option lang="ml" value="ml">മലയാളം</option><option lang="mn" value="mn">Монгол</option><option lang="ms" value="ms">Bahasa Melayu</option><option lang="nl" value="nl">Nederlands</option><option lang="pt" value="pt">Português (Brasil)</option><option lang="pt-PT" value="pt-PT">Português (Portugal)</option><option lang="ru" value="ru">Русский</option><option lang="sv" value="sv">Svenska</option><option lang="ta" value="ta">தமிழ்</option><option lang="th" value="th">ไทย</option><option lang="tr" value="tr">Türkçe</option><option lang="uk" value="uk">Українська</option><option lang="vi" value="vi">Tiếng Việt</option><option lang="zh" value="zh">简体中文</option><option lang="zh-Hant" value="zh-Hant">繁體中文</option></select></label>
+</header>
+<main>
+<article>
+<div class="stamp" dir="ltr"><span>2026</span><svg viewBox="0 0 78 24" width="78" height="24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 6 Q18 -1 39 6 T77 6 M1 12 Q18 5 39 12 T77 12 M1 18 Q18 11 39 18 T77 18"/></svg><span>2027</span></div>
+<h1>A New Year letter from the developer ❤️</h1>
+<div class="subtitle">Looking back at 2026 and ahead to 2027</div>
+<p>Hi there,</p>
+<p>I’m the developer of Tachimanga. Whether you’ve been here since the very beginning or just downloaded the app yesterday, I wanted to take a moment to say thank you.</p>
+<p>Tachimanga first came out in May 2023. Three and a half years later, so many of you still open it every day to read the stories you love. I still find that a little incredible.</p>
+<p>A few days ago I went back and read the roadmap I posted a year ago. And honestly, I surprised myself a little.</p>
+<p>We actually did it.</p>
+<p>Apart from a few experiments I’d marked with a question mark, everything on that list made it into Tachimanga. We even built a few things I hadn’t thought of back then.</p>
+<h2>We kept building. You kept reading.</h2>
+<p>In 2026 we shipped 17 app updates and 56 beta updates, with 46 new features, 71 improvements and 51 bug fixes.</p>
+<a class="poster" href="recap-hd.webp"><img src="recap.webp" width="1200" height="1500" decoding="async" loading="lazy" alt="2026 updates and readers’ year-end recaps"></a>
+<p>From bulk migration and two-way tracking to Liquid Glass, realistic page curl, iPhone Duo support, automatic background updates, library imports and our first Reading Recap, it’s been quite a year.</p>
+<p>One of my favorite little details is that when you fold your iPhone Duo while reading, the manga cover appears on the outside. There’s something lovely about putting down a book and still being able to see its cover.</p>
+<p>I love working on things like that.</p>
+<p>Of course, I didn’t get everything right. In December we redesigned Reading Insights and changed how pull-to-refresh works in Library. A week later, after hearing from you, we brought back the classic Insights screen as an option and restored the old refresh behavior. 😅</p>
+<p>Behind so many of those fixes was someone who took the time to write to me, send a screenshot or patiently try one more build.</p>
+<p>If that was you, thank you. You made the app better for people you’ll never meet.</p>
+<p>I genuinely believe Tachimanga now offers one of the best manga reading experiences on any platform. I’m incredibly proud of what we’ve built together.</p>
+<h2>So, what’s next for 2027?</h2>
+<p>The biggest project I want to take on is gradually rebuilding Tachimanga using Apple’s native technologies, starting with the reader. There may be stretches when it looks like not much is happening, but I believe it’ll be worth it. Here’s what else I’m excited to work on.</p>
+<ul><li>A new image engine for very long and high-resolution pages, and better performance throughout the app</li><li>End-to-end encryption for Sync</li><li>Fit to height and panel-by-panel reading</li><li>In-page manga translation and AI image upscaling</li><li>Home Screen widgets</li><li>Subcategories, dynamic categories and reading lists</li><li>Reading challenges and achievement badges</li><li>Manga recommendations and maybe even a place to talk about manga together</li></ul>
+<p>I’m keeping the roadmap a little more open this time. Some of these ideas could take months of research, experimentation and feedback from you. I can’t promise they’ll all arrive in 2027. But I’m excited to see how far we can get.</p>
+<h2>A personal thank you</h2>
+<p>Seeing the Reading Recaps you shared in December was a special moment for me. Some of you spent hundreds, even thousands of hours reading with Tachimanga in 2026.</p>
+<p>It’s a wonderful feeling knowing that something I’ve spent so much of my life building has become a small part of yours.</p>
+<p>To everyone who translated the app, tested a beta, reported a bug, suggested a feature, helped another reader or recommended Tachimanga to a friend, thank you.</p>
+<p>Every subscription and lifetime purchase gives me more time to work on Tachimanga, including spending an unreasonable amount of time on tiny details most people might never notice.</p>
+<p>If Tachimanga has made your reading a little more enjoyable and you’d like to support its development, I’d be incredibly grateful. Please make that decision based on what the app offers today, regardless of what’s on the roadmap.</p>
+<p>And if you’re using the free version, I’m just as glad you’re here. ❤️</p>
+<div class="support"><a id="premium" href="tachimanga://go?url=%2Fpurchase%3Ffrom%3Dletter2027">Support Tachimanga with Premium</a>
+<small>In Tachimanga, go to More → Get Premium.</small></div>
+<footer><p>Thank you for making Tachimanga part of your year, and for being such a big part of mine.</p>
+<p>Here’s to another year of wonderful stories, quiet evenings and staying up way too late reading “just one more chapter.”</p>
+<p>Happy New Year, and happy reading! ❤️</p>
+<p class="signature">— The developer of Tachimanga</p></footer>
+</article>
+</main>
+<script>if (!window.redirecting) {
+  const menu = document.querySelector('select')
+  menu.addEventListener('change', () => {
+    location.href = menu.value + '.html' + location.search
+  })
+  // 只在官网采集汇总阅读行为，链接中不携带 App 设备标识。
+  if (location.hostname === 'tachimanga.app') {
+    window.dataLayer = window.dataLayer || []
+    function gtag() { window.dataLayer.push(arguments) }
+    const send = (name, props = {}) => gtag('event', name, {
+      letter_locale: document.documentElement.lang, ...props
+    })
+    gtag('js', new Date())
+    gtag('config', 'G-9LFFK539EF')
+    const tag = document.createElement('script')
+    tag.async = true
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-9LFFK539EF'
+    document.head.appendChild(tag)
+    send('letter_open')
+    document.getElementById('premium').addEventListener('click', () => send('letter_premium'))
+    const remaining = new Set([50,90])
+    function depth() {
+      const pct = 100 * (scrollY + innerHeight) / document.documentElement.scrollHeight
+      for (const threshold of remaining) {
+        if (pct >= threshold) {
+          remaining.delete(threshold)
+          send('letter_scroll_' + threshold)
+        }
+      }
+    }
+    addEventListener('scroll', depth, {passive:true})
+    let since = document.hidden ? null : performance.now()
+    function visibility() {
+      if (document.hidden && since !== null) {
+        send('letter_time', {visible_seconds: Math.round((performance.now() - since) / 1000)})
+        since = null
+      } else if (!document.hidden && since === null) {
+        since = performance.now()
+      }
+    }
+    document.addEventListener('visibilitychange', visibility)
+  }
+}
+</script>
+</body></html>
